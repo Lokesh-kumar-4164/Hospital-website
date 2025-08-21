@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharmacist Dashboard</title>
+  <link rel="stylesheet" href="../common.css" />
+</head>
+<body class="bg-gray-200">
+  <!-- Pharmacist Login Cover -->
+  <div id="login-cover-div" class="h-screen w-screen flex items-center justify-center bg-gray-300">
+    <div id="login-div" class="space-y-6 bg-white w-[90%] max-w-md rounded-xl p-8 shadow-2xl">
+      <h1 class="text-2xl font-bold text-center">Pharmacist Login</h1>
+      <p class="text-center">Enter your credentials</p>
+      <form details-form pharmacist-form class="space-y-5">
+        <div class="space-y-2">
+          <label for="email-login" class="text-lg">Email</label>
+          <input type="text" name="email" class="w-full p-2 border rounded" />
+        </div>
+        <div class="space-y-2">
+          <label for="password-login" class="text-lg">Password</label>
+          <input type="password" name="password" class="w-full p-2 border rounded" />
+        </div>
+        <div>
+          <button login-btn type="button" class="w-full py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+            Login
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Pharmacist Dashboard -->
+  <div id="pharmacist-dashboard" class="hidden w-full min-h-screen flex flex-col items-center justify-center bg-gray-200 p-4">
+    <div class="bg-white p-8 rounded-lg shadow-2xl w-full max-w-4xl">
+      <div class="flex justify-between items-center">
+        <h1 class="text-2xl font-bold">
+          Welcome, Pharmacist <span id="pharmacist-name"></span>
+        </h1>
+        <button id="logout-btn" class="px-5 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600">
+          Logout
+        </button>
+      </div>
+      <!-- Navigation Tabs -->
+      <div class="mt-6">
+        <nav class="flex space-x-4">
+          <button id="manage-orders-btn" class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 focus:outline-none">
+            Manage Orders
+          </button>
+        </nav>
+      </div>
+      <!-- Content Section -->
+      <div class="mt-8">
+        <div id="manage-orders-section" class="pharmacist-section">
+          <h2 class="text-xl font-semibold mb-4">Manage Orders</h2>
+          <ul class="space-y-3">
+            <li class="p-4 bg-gray-100 rounded shadow flex justify-between items-center">
+              <span>Order #101: 20 boxes of Paracetamol</span>
+              <button class="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600">Process</button>
+            </li>
+            <li class="p-4 bg-gray-100 rounded shadow flex justify-between items-center">
+              <span>Order #102: 15 bottles of Ibuprofen</span>
+              <button class="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600">Process</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./pharmacist.js"></script>
+</body>
+</html>

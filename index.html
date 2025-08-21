@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCare hospitals</title>
+    <link rel="stylesheet" href="./common.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body >
+<div class="h-auto">
+    <div class="flex justify-between p-2 mb-1  items-center">
+      <div class="logo rounded-xl">
+      </div>
+        <div class=" flex justify-center items-center relative">
+          <input type="search" autocomplete="off" class=" px-8 border border-gray-900 py-1 text-[1.2em] font-[w400] rounded-xl" placeholder="Search for a doctor" name="doctor-search" id="doctor-search">
+          <div id="list-on-focus" class="rounded-xl absolute top-10 left-0 w-[100%]  bg-slate-200 z-10 cursor-pointer max-h-96 overflow-scroll min-h-0 outline-none hover:border-none">
+            
+          </div>
+          <!-- template of doctors list-cards  -->
+           
+          <template id="doctor-list-template">
+            <div class="doctor-list-card flex space-x-6  w-[100%] items-center m-3">
+              <img src="./assets/doctor1.jpg" class="h-14 w-14 rounded-xl border-1 border-teal-300">
+              <div class="details-doc space-y-0">
+                <h1 class="text-[1rem] m-0 p-0">Lokesh kumar</h1>
+                <p>cardiology</p>
+              </div>
+             </div>
+          </template>
+          
+        </div>
+        <button class="font-semibold text-xl  text-teal-500">help</button>
+    </div>
+    <!-- h2s -->
+    <div class="flex ">
+        <div class="h2s flex w-[100%] justify-center space-x-20 mb-0  cursor-pointer">
+          <div class="down-arrow  relative " >
+            <div class="flex justify-center items-center " id="patient-care-div">
+            <h2 class="h2">Patient care</h2>
+            <img src="./assets/down-arrow2.png" class="bg-[rgb(237, 234, 234)] pb-2 colored-arrow" height="20px" width="30px" alt="">
+          </div>
+            <div id="hidden-box-1" class="hidden-boxes ">
+              <p class="text-on-hover mb-0 doctors-list">Find a Doctor</p>
+              <p class="text-on-hover">Pay online</p>
+              <p class="text-on-hover novacare-surgery">NovaCare surgery</p>
+            </div>
+          </div>
+          <div class="drop-down relative">
+            <div class=" flex justify-center items-center" id="hospitals-div">
+              <h2 class="h2">Find Hospital</h2>
+            <img src="./assets/down-arrow2.png" class="bg-[rgb(237, 234, 234)] pb-2 colored-arrow" height="20px" width="30px" alt="">
+            </div>
+            <div id="hidden-box-2" class="hidden-boxes ">
+              <p class="text-on-hover mb-0  hosps-in-india">Hospitals in India</p>
+              <p class="text-on-hover">Fertility</p>
+              <p class="text-on-hover">Proton centers</p>
+            </div>
+          </div>
+          <div class="drop-down relative">
+            <div class=" flex justify-center items-center " id="contact-us-div">
+              <h2 class="h2">Buy medicine</h2>
+            <img src="./assets/down-arrow2.png" class="bg-[rgb(237, 234, 234)] pb-2 colored-arrow" height="20px" width="30px" alt="">
+            </div>
+            <div id="hidden-box-3" class="hidden-boxes ">
+              <p class="text-on-hover mb-0 buy-med">Buy once</p>
+              <p class="text-on-hover buy-med">Buy monthly</p>
+            </div>
+          </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- carousol -->
+<div id="carouselExample" class="carousel slide rounded-lg mx-3">
+    <div class="carousel-inner ">
+      <div id="csl-item1" class="carousel-item active ">
+        <div class="content-in-csl">
+          <h2>Expert Care You Can Trust</h2>
+          <p>Our hospital is home to skilled and compassionate professionals dedicated to delivering exceptional care. With expertise in diverse medical fields, our team ensures personalized treatment and the best outcomes for every patient.</p>
+        </div>
+      </div>
+      <div id="csl-item2"  class="carousel-item">
+        <div class="content-in-csl relative top-5 left-[44rem]">
+          <h2>
+            Compassionate Care for Children</h2>
+          <p>Our hospital is committed to providing gentle and expert care for children. With a dedicated team of specialists, we ensure every child feels safe, comfortable, and well cared for.</p>
+        </div>
+      </div>
+      <div id="csl-item3"  class="carousel-item">
+        <div class="content-in-csl">
+          <h2>Equipped with Excellence</h2>
+          <p>Our hospital is equipped with state-of-the-art medical technology to ensure accurate diagnoses and effective treatments. We prioritize advanced tools to deliver the highest standard of care.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- cards -->
+   <div class="flex items-center justify-center h-96 space-x-8">
+    <!-- card -->
+     <div class="card p-12 doctors-list" >
+        <img src="./assets/bookappointment.svg" class="h-16 w-16" alt="">
+        <p class="">Book appointment</p>
+     </div>
+     <div class="card p-12 hosps-in-india">
+      <img src="./assets/find-hospital.svg" class="h-16 w-16" alt="">
+      <p class="">Find hospital</p>
+   </div>
+   <div class="card p-12 buy-med">
+    <img src="./assets/buy-meds.svg" class="h-16 w-16" alt="">
+    <p class="">Buy Medicine</p>
+ </div>
+   </div>
+
+   <!-- Specialities -->
+    <div>
+      <div class="flex flex-col justify-center items-center px-16 space-y-4">
+        <h1>Centres of Clinical Excellence</h1>
+        <p class="text-center text-[20px]">NovaCare Hospitals has dedicated Centres of Excellence for several key specialties and super specialties. They are unique and state of the art facilities spread across several of the NovaCare hospital locations and each Centre of Excellence stands out as a citadel of world class clinical outcomes.</p>
+      </div>
+      
+       <div class="my-10">
+        <!-- empty div for space -->
+       </div>
+       <!-- cards and image -->
+      <div class=" flex p-10" id="img-cards">
+        <img src="./assets/doctor-with-patient.jpg" class="rounded-xl h-80 w-[450px]" alt="">
+        <div class="cards-bside-img px-7 w-[100%]">
+          <div class="card cardiology px-4">
+            <img src="./assets/cardiology.svg" class="h-16 w-16" alt="">
+            <p>Cardiology</p>
+          </div>
+          <div class=" card dermatology px-4">
+            <img src="./assets/dermatology.svg" class="h-16 w-16" alt="">
+            <p class="text-black" >Dermatology</p>
+          </div>
+          <div class="card nephrology px-4">
+            <img src="./assets/nephrology.svg" class="h-16 w-16" alt="">
+            <p>Nephrology</p>
+          </div>
+          
+          <div class="card neurology px-4">
+            <img src="./assets/neurology.svg" class="h-16 w-16" alt="">
+            <p>Neurology</p>
+          </div>
+          <div class="card urology px-4">
+            <img src="./assets/urology.svg" class="h-16 w-16" alt="">
+            <p>Urology</p>
+          </div>
+          <div class="card plastic-surgery px-4">
+            <img src="./assets/plastic-surgery.svg" class="h-16 w-16" alt="">
+            <p>Plastic Surgery</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- why choose us -->
+     <div class="div-text-img bg-teal-50  p-10 space-x-6 flex">
+      <div class="why-us ">
+        <h1 >Why choose NovaCare?</h1>
+        <p>NovaCare is committed to providing personalized, high-quality healthcare with a focus on your well-being. Our skilled team, advanced technology, and compassionate approach ensure that you receive the best care, tailored to your needs.</p>
+        <h1>Hospitals in India</h1>
+        <p>NovaCare stands as one of India's leading hospitals, renowned for excellence in medical care and innovation. With state-of-the-art facilities and a team of top experts, we are committed to setting benchmarks in healthcare across the nation.
+        </p>
+        <div class=" flex justify-center items-center space-x-4">
+          <div class="static-card bg-white cursor-default">
+            <img src="./assets/charminar.png" class="h-10 w-10">
+            <p>Hyderabad</p>
+          </div>
+          <div class="static-card bg-white cursor-default">
+            <img src="./assets/taj-mahal.jpg" class="h-10 w-10">
+            <p>Delhi</p>
+          </div>
+          <div class="static-card bg-white cursor-default">
+            <img src="./assets/budha.png" class="h-10 w-10">
+            <p>Amaravathi</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white">
+        <img src="./assets/group-of-drs3.avif" class="h-[400px] w-[1200px] rounded-xl" alt="">
+      </div>
+
+     </div>
+     <!-- footer details -->
+      <hr>
+     <footer>
+      <div class=" w-[100%] bg-slate-700 flex text-white pt-16 ">
+        <div class="logo-footer p-16  pt-0 flex flex-col justify-center items-center ">
+          <img src="./assets/logo2.jpg" class="h-16 w-16 rounded-xl" alt="">
+          <div class="contact-us-and-hr space-y-0 mt-5">
+            <h3 class="h3-in-footer">contact us</h3>
+          <hr class="w-[100%]" style="border: 2px solid white;">
+          <p class="mt-3">ph:9676467787</p>
+          <p>email:novacare@email.com</p>
+          </div>
+        </div>
+        <div class="flex w-[80%] justify-around mx-20">
+        <div class="patient-care-footer space-y-0 ">
+          <h3 class="h3-in-footer ">
+            Patient Care
+          </h3>
+          <hr class="w-[100%] mb-3" style="border: 2px solid white;">
+          <p class="text-in-footer  doctors-list">Find a doctor</p>
+          <p class="text-in-footer">Pay online</p>
+          <p class="text-in-footer novacare-surgery">NovaCare surgery</p>
+
+        </div>
+        <div class="find-hospital-footer space-y-0">
+          <h3 class="h3-in-footer ">
+            Find hospital
+          </h3>
+          <hr class="w-[100%] mb-3" style="border: 2px solid white;">
+          <p class="text-in-footer hosps-in-india">Hospitals in india</p>
+          <p class="text-in-footer">Feritility</p>
+          <p class="text-in-footer">Proton centers</p>
+
+        </div>
+        <div class="buy-medicine-footer space-y-0">
+          <h3 class="h3-in-footer">
+            Buy medicine
+          </h3>
+          <hr class="w-[100%] mb-3" style="border: 2px solid white;">
+          <p class="text-in-footer buy-med">Buy once</p>
+          <p class="text-in-footer buy-med">Buy monthly</p>
+          
+        </div>
+        <div class="buy-medicine-footer space-y-0">
+          <h3 class="h3-in-footer">
+            Use as
+          </h3>
+          <hr class="w-[100%] mb-3" style="border: 2px solid white;">
+          <p doctor-use class="text-in-footer buy-med">Doctor</p>
+          <p admin-use class="text-in-footer buy-med">Admin</p>
+          <p pharmacist-use class="text-in-footer buy-med">Pharmacist</p>
+          
+        </div>
+        </div>
+      </div>
+      <div class="ending bg bg-slate-800 h-10 w-[100%] flex justify-between items-center">
+        <div class=" text-white">
+          @copy right NovaCare website
+        </div>
+        <div class="flex text-white space-x-8 mx-7">
+          <div class="text-in-footer" >FAQ</div>
+          <div class="text-in-footer">CRM</div>
+        </div>
+
+    </div>
+     </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>

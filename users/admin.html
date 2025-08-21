@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../common.css" />
+</head>
+<body class="bg-gray-200">
+  <!-- Admin Login Cover -->
+  <div id="login-cover-div" class="h-screen w-screen flex items-center justify-center bg-gray-300">
+    <div id="login-div" class="space-y-6 bg-white w-[90%] max-w-md rounded-xl p-8 shadow-2xl">
+      <h1 class="text-2xl font-bold text-center">Admin Login</h1>
+      <p class="text-center">Enter your admin credentials</p>
+      <form details-form admin-form class="space-y-5">
+        <div class="space-y-2">
+          <label for="email-login" class="text-lg">Email</label>
+          <input type="text" name="email" class="w-full p-2 border rounded" />
+        </div>
+        <div class="space-y-2">
+          <label for="password-login" class="text-lg">Password</label>
+          <input type="password" name="password" class="w-full p-2 border rounded" />
+        </div>
+        <div>
+          <button login-btn type="button" class="w-full py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+            Login
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard -->
+  <div id="admin-dashboard" class="hidden w-full min-h-screen flex flex-col items-center justify-center bg-gray-200 p-4">
+    <div class="bg-white p-8 rounded-lg shadow-2xl w-full max-w-4xl">
+      <div class="flex justify-between items-center">
+        <h1 class="text-2xl font-bold">Welcome, Admin</h1>
+        <button id="logout-btn" class="px-5 py-2 bg-red-500 text-white rounded-lg hover:bg-red-600">
+          Logout
+        </button>
+      </div>
+      <!-- Navigation Tabs -->
+      <div class="mt-6">
+        <nav class="flex space-x-4">
+          <button id="manage-users-btn" class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 focus:outline-none">
+            Manage Users
+          </button>
+          <button id="manage-doctors-btn" class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 focus:outline-none">
+            Manage Doctors
+          </button>
+          <button id="update-hospital-btn" class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 focus:outline-none">
+            Update Hospital Info
+          </button>
+        </nav>
+      </div>
+      <!-- Content Sections -->
+      <div class="mt-8">
+        <!-- Manage Users Section -->
+        <div id="manage-users-section" class="admin-section">
+          <h2 class="text-xl font-semibold mb-4">Manage Users</h2>
+          <ul class="space-y-3">
+            <li class="p-4 bg-gray-100 rounded shadow flex justify-between items-center">
+              <span>User: John Doe (john@example.com)</span>
+              <div>
+                <button class="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600">Edit</button>
+                <button class="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 ml-2">Delete</button>
+              </div>
+            </li>
+            <li class="p-4 bg-gray-100 rounded shadow flex justify-between items-center">
+              <span>User: Jane Smith (jane@example.com)</span>
+              <div>
+                <button class="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600">Edit</button>
+                <button class="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 ml-2">Delete</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <!-- Manage Doctors Section -->
+        <div id="manage-doctors-section" class="admin-section hidden">
+          <h2 class="text-xl font-semibold mb-4">Manage Doctors</h2>
+          <ul class="space-y-3">
+            <li class="p-4 bg-gray-100 rounded shadow flex justify-between items-center">
+              <span>Doctor: Dr. Lokesh (lokesh@gmail.com)</span>
+              <div>
+                <button class="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600">Edit</button>
+                <button class="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 ml-2">Delete</button>
+              </div>
+            </li>
+            <li class="p-4 bg-gray-100 rounded shadow flex justify-between items-center">
+              <span>Doctor: Dr. Dheeraj (dheeraj@gmail.com)</span>
+              <div>
+                <button class="px-3 py-1 bg-green-500 text-white rounded hover:bg-green-600">Edit</button>
+                <button class="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600 ml-2">Delete</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <!-- Update Hospital Info Section -->
+        <div id="update-hospital-section" class="admin-section hidden">
+          <h2 class="text-xl font-semibold mb-4">Update Hospital Information</h2>
+          <form class="space-y-4">
+            <div>
+              <label for="hospital-name" class="block mb-1">Hospital Name</label>
+              <input type="text" id="hospital-name" class="w-full p-2 border rounded" placeholder="Enter Hospital Name" />
+            </div>
+            <div>
+              <label for="hospital-address" class="block mb-1">Address</label>
+              <input type="text" id="hospital-address" class="w-full p-2 border rounded" placeholder="Enter Address" />
+            </div>
+            <div>
+              <label for="hospital-contact" class="block mb-1">Contact</label>
+              <input type="text" id="hospital-contact" class="w-full p-2 border rounded" placeholder="Enter Contact Number" />
+            </div>
+            <button type="button" id="update-hospital-info-btn" class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+              Update Info
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./admin.js"></script>
+</body>
+</html>

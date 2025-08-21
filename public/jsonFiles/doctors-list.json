@@ -1,0 +1,185 @@
+{
+    "doctors": [
+      {
+        "id": "doctor1",
+        "dName": "Dr. Priya Sharma",
+        "education": "MBBS, MD Dermatology",
+        "registrationNo": "DER12345",
+        "experience": "8 years",
+        "res": "Mumbai, India",
+        "specialization": "Dermatology",
+        "imgSrc": "../assets/doctor1.jpg"
+      },
+      {
+        "id": "doctor2",
+        "dName": "Dr. Rajitha Mehta",
+        "education": "MBBS, MD Dermatology",
+        "registrationNo": "DER67890",
+        "experience": "10 years",
+        "res": "Delhi, India",
+        "specialization": "Dermatology",
+        "imgSrc": "../assets/doctor2.jpg"
+      },
+      {
+        "id": "doctor3",
+        "dName": "Dr. Kavita Desai",
+        "education": "MBBS, Diploma in Dermatology",
+        "registrationNo": "DER11223",
+        "experience": "5 years",
+        "res": "Pune, India",
+        "specialization": "Dermatology",
+        "imgSrc": "../assets/doctor3.jpg"
+      },
+      {
+        "id": "doctor4",
+        "dName": "Dr. Neeraj Kapoor",
+        "education": "MBBS, MD Dermatology",
+        "registrationNo": "DER44556",
+        "experience": "7 years",
+        "res": "Kolkata, India",
+        "specialization": "Dermatology",
+        "imgSrc": "../assets/doctor4.jpg"
+      },
+      {
+        "id": "doctor5",
+        "dName": "Dr. Arjun Nair",
+        "education": "MBBS, MD Cardiology",
+        "registrationNo": "CAR98765",
+        "experience": "15 years",
+        "res": "Chennai, India",
+        "specialization": "Cardiology",
+        "imgSrc": "../assets/doctor5.jpg"
+      },
+      {
+        "id": "doctor6",
+        "dName": "Dr. Snehanth Reddy",
+        "education": "MBBS, DM Cardiology",
+        "registrationNo": "CAR65432",
+        "experience": "12 years",
+        "res": "Hyderabad, India",
+        "specialization": "Cardiology",
+        "imgSrc": "../assets/doctor6.jpg"
+      },
+      {
+        "id": "doctor7",
+        "dName": "Dr. Aditya Kumar",
+        "education": "MBBS, MD Cardiology",
+        "registrationNo": "CAR32109",
+        "experience": "10 years",
+        "res": "Bangalore, India",
+        "specialization": "Cardiology",
+        "imgSrc": "../assets/doctor7.jpg"
+      },
+      {
+        "id": "doctor8",
+        "dName": "Dr. Mahith Joshi",
+        "education": "MBBS, DM Cardiology",
+        "registrationNo": "CAR54321",
+        "experience": "8 years",
+        "res": "Ahmedabad, India",
+        "specialization": "Cardiology",
+        "imgSrc": "../assets/doctor8.jpg"
+      },
+      {
+        "id": "doctor9",
+        "dName": "Dr. Rajeswari Gupta",
+        "education": "MBBS, MD Nephrology",
+        "registrationNo": "NEP78901",
+        "experience": "9 years",
+        "res": "Jaipur, India",
+        "specialization": "Nephrology",
+        "imgSrc": "../assets/doctor9.jpg"
+      },
+      {
+        "id": "doctor10",
+        "dName": "Dr. Anjali Verma",
+        "education": "MBBS, DM Nephrology",
+        "registrationNo": "NEP89012",
+        "experience": "7 years",
+        "res": "Lucknow, India",
+        "specialization": "Nephrology",
+        "imgSrc": "../assets/doctor10.jpg"
+      },
+      {
+        "id": "doctor11",
+        "dName": "Dr. Mohitha Singhania",
+        "education": "MBBS, MD Nephrology",
+        "registrationNo": "NEP90123",
+        "experience": "6 years",
+        "res": "Chandigarh, India",
+        "specialization": "Nephrology",
+        "imgSrc": "../assets/doctor11.jpg"
+      },
+      {
+        "id": "doctor12",
+        "dName": "Dr. Seema Bhardwaj",
+        "education": "MBBS, DM Neurology",
+        "registrationNo": "NEU45678",
+        "experience": "11 years",
+        "res": "Patna, India",
+        "specialization": "Neurology",
+        "imgSrc": "../assets/doctor12.jpg"
+      },
+      {
+        "id": "doctor13",
+        "dName": "Dr. Karunima Malhotra",
+        "education": "MBBS, MD Neurology",
+        "registrationNo": "NEU56789",
+        "experience": "8 years",
+        "res": "Bhopal, India",
+        "specialization": "Neurology",
+        "imgSrc": "../assets/doctor13.jpg"
+      },
+      {
+        "id": "doctor14",
+        "dName": "Dr. Pooja Chaturvedi",
+        "education": "MBBS, DM Neurology",
+        "registrationNo": "NEU67890",
+        "experience": "9 years",
+        "res": "Nagpur, India",
+        "specialization": "Neurology",
+        "imgSrc": "../assets/doctor14.jpg"
+      },
+      {
+        "id": "doctor15",
+        "dName": "Dr. Rohan Deshmukh",
+        "education": "MBBS, MD Urology",
+        "registrationNo": "URO13579",
+        "experience": "10 years",
+        "res": "Indore, India",
+        "specialization": "Urology",
+        "imgSrc": "../assets/doctor15.jpg"
+      },
+      {
+        "id": "doctor16",
+        "dName": "Dr. Shwet Iyer",
+        "education": "MBBS, DM Urology",
+        "registrationNo": "URO24680",
+        "experience": "12 years",
+        "res": "Coimbatore, India",
+        "specialization": "Urology",
+        "imgSrc": "../assets/doctor16.jpg"
+      },
+      {
+        "id": "doctor17",
+        "dName": "Dr. Sameer Khanna",
+        "education": "MBBS, MS Plastic Surgery",
+        "registrationNo": "PLS12367",
+        "experience": "13 years",
+        "res": "Kochi, India",
+        "specialization": "Plastic Surgery",
+        "imgSrc": "../assets/doctor17.jpg"
+      },
+      {
+        "id": "doctor18",
+        "dName": "Dr. Neha Suri",
+        "education": "MBBS, MCh Plastic Surgery",
+        "registrationNo": "PLS89012",
+        "experience": "14 years",
+        "res": "Visakhapatnam, India",
+        "specialization": "Plastic Surgery",
+        "imgSrc": "../assets/doctor18.jpg"
+      }
+    ]
+  }
+  

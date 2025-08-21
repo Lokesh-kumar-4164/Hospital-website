@@ -1,0 +1,426 @@
+@tailwind base;
+@tailwind components;
+/* html,body {
+  font-family: "Open Sans", Arial, sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color:rgb(237, 234, 234)  !important;
+  } */
+  /* @layer base {
+    body {
+      @apply font-sans; /* Apply the configured font globally 
+    }
+  } */
+  
+
+body {
+  font-family: "Open Sans", serif;
+  font-weight: 500;
+
+}
+  .colored-arrow {
+    filter:  saturate(100%) brightness(0%) ;
+  }
+  
+  .drop-down:hover  .colored-arrow{
+    
+    filter: invert(48%) sepia(98%) saturate(670%) hue-rotate(198deg) brightness(92%) contrast(87%);
+    /* Adjust filter values to approximate rgb(96, 150, 243) */
+  }
+  .drop-down:hover  .h2{
+    
+    filter: invert(48%) sepia(98%) saturate(670%) hue-rotate(198deg) brightness(92%) contrast(87%);
+    /* Adjust filter values to approximate rgb(96, 150, 243) */
+  }
+  
+#search-meds-bar:focus {
+    border-color: #333333; /* Navy blue border */
+    box-shadow: 0 5px 10px rgba(4, 110, 112, 0.3);
+    outline: none
+  }
+  .h2{
+    
+    font-family: "Roboto", serif;
+    font-size: 1em !important;
+    font-weight: 400 !important;
+  }
+
+  .content-in-csl{
+    @apply relative top-20 left-[44rem] text-justify  w-96 backdrop-blur-xl p-3 rounded-xl font-[w500]
+  }
+  #csl
+
+  #carouselExample{
+    @apply rounded-md;
+    background-color: rgb(237, 234, 234) !important;
+    width: 100%;
+    padding: 0px 20px 20px 30px ;
+    background: white;
+    border-radius: 10px; /* Optional: Rounded corners */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  }
+
+  .h2:hover{
+    color:rgb(96, 150, 243);
+  }
+
+  #csl-item1{
+    background-image: url("../assets/women-mask.jpg");
+  }
+  #csl-item2{
+    background-image: url("../assets/women-child.webp");
+  }
+
+  #csl-item3{
+    background-image: url("../assets/equipment.jpg");
+  }
+  /* Style the div containing the image */
+  .carousel-item {
+    height: 500px;
+    width: 100%;
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .logo{
+    height: 100px;
+    width: 100px;
+    background-image: url("../assets/logo2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  /* .search-icon{
+    height: 100px;
+    width: 100px;
+    background-image: url("search-symbol.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  } */
+  
+  .card{
+    @apply  flex items-center justify-center space-y-3 text-black;
+    position: relative;
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: white;
+    border: none; /* No visible border */
+    box-shadow: 0 0 10px 2px rgba(41, 43, 43, 0.5); /* Soft teal shadow */
+    border-radius: 8px; /* Optional: Rounded corners */
+    transition: box-shadow 0.3s ease;
+    background: white;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+  }
+  
+  .card:hover {
+    background: linear-gradient(135deg, #48c9b0, #51a399); /* Reverse the gradient on hover for effect */
+    box-shadow: 0 0 15px 4px rgba(133, 240, 240, 0.7); 
+  }
+  .cards-bside-img{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  .static-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid rgba(0, 0, 0, 0.1); /* Light border */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    border-radius: 8px; /* Optional: Rounded corners */
+    padding: 10px  20px 0px 20px; /* Optional: Inner spacing */
+    background-color: white; /* Optional: Background color */
+  }
+
+  .h3-in-footer{
+    @apply text-white text-[20px];
+  }
+  .text-in-footer:hover{
+    @apply text-yellow-400 cursor-pointer;
+  }
+  .text-on-hover:hover{
+    @apply text-teal-500;
+  }
+
+  .hidden-boxes{
+    @apply absolute top-8 left-0 z-10 space-y-0 border p-3 w-56 bg-slate-200 rounded-md;
+    
+    font-weight: 380;
+    opacity: 0; /* Initially hidden */
+    visibility: hidden; /* Prevent interaction when hidden */
+    transform:  translate3d(30px); /* Slightly move upwards initially */
+    transition: opacity 0.5s ease, transform 0.3s ease, visibility 0.3s;
+  }
+  
+  #patient-care-div:hover + #hidden-box-1,#hidden-box-1:hover{
+    display: block;
+    opacity: 1; /* Fully visible */
+    visibility: visible; /* Make interactable */
+    transform: translateY(0);
+  }
+
+  #hospitals-div:hover + #hidden-box-2,#hidden-box-2:hover{
+    display: block;
+    opacity: 1; /* Fully visible */
+    visibility: visible; /* Make interactable */
+    transform: translateY(0);
+  }
+  #contact-us-div:hover + #hidden-box-3,#hidden-box-3:hover{
+    display: block;
+    opacity: 1; /* Fully visible */
+    visibility: visible; /* Make interactable */
+    transform: translateY(0);
+  }
+
+  .doctor-cards{
+    @apply h-96 ;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+    row-gap: 20px;
+  }
+
+  .doctor-card{
+    @apply rounded-xl  ;
+    background-color: #ffffff; /* White background for contrast */
+  border-radius: 12px; /* Smooth rounded corners */
+  padding: 20px; /* Add some internal spacing */
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15), 0 4px 6px rgba(0, 0, 0, 0.1); /* Clean shadow */
+  transition: transform 0.2s, box-shadow 0.2s;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr ;
+    
+    column-gap: 15px;
+  }
+  .image-in-card{
+    @apply flex justify-center items-center;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 7;
+  }
+  .details{
+    grid-column-start: 4;
+    grid-column-end: -1;
+    grid-row-start: 1;
+    grid-row-end: 7;
+  }
+  .available{
+    grid-column: 1/-1;
+    grid-row: 7/-1;
+  }
+
+  .img-in-img-div{
+    @apply rounded-2xl h-[70%] w-[70%] border-2 border-teal-500;
+
+  }
+  .p-in-details{
+    @apply text-[13px];
+    font-weight: 300;
+    
+  }
+
+  .book-appointment-btn{
+    @apply px-8 py-2 border rounded-xl text-white;
+    background: linear-gradient(135deg, #4c786b, #60c9de);
+    border: none;
+    cursor: pointer; /* Pointer cursor on hover */
+  transition: background 0.3s, transform 0.2s;
+  }
+ .book-appointment-btn:hover{
+  background: linear-gradient(135deg, #83f5d5, #74dbf0);
+  color: black;
+ }
+
+ #surgery-div{
+  background-image: url("../assets/doctor-ready-for-surgery.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+ }
+
+ .surgery-sodhi{
+  
+  font-weight: 100;
+ }
+
+ .nav-ps{
+  @apply text-white text-on-hover cursor-pointer ;
+ }
+ #baby-care-p:hover + #baby-care-div, #baby-care-div:hover{
+  display: block;
+  opacity: 1; /* Fully visible */
+    visibility: visible; /* Make interactable */
+    transform: translateY(0);
+ }
+
+  #search-bg-img{
+    background-image: url("../assets/search-bg-img-bm.jpg");
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .search-meds {
+    /* Base border */
+    background: linear-gradient(white, white) padding-box, 
+                linear-gradient(45deg, #ff6f61, #ffaf61, #61d4ff) border-box; /* Gradient border */
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3), /* Shadow for 3D depth */
+                -2px -2px 4px rgba(255, 255, 255, 0.5); /* Light highlight */
+    border-radius: 10px; /* Optional for rounded edges */
+}
+
+#search-container{
+  display: none;
+}
+
+#search-meds-bar:focus ~ #search-container,  #search-container:hover{
+  display: block;
+}
+
+
+
+.form-element{
+  @apply m-8 space-y-3;
+}
+
+.form-element > label{
+  @apply text-[1.2em];
+}
+.form-element > input{
+  @apply w-96 rounded-xl px-2 py-2 text-white border bg-teal-800 border-teal-600;
+}
+.form-container{
+  background: linear-gradient(to right, #4db6ac, #64b5f6);
+  background-size: cover;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.drop-down-time  option :hover{
+  color: teal;
+  background-color: white;
+
+}
+
+#list-on-focus{
+  display: none;
+}
+
+
+#doctor-search:focus + #list-on-focus, #list-on-focus:hover{
+  display: block;
+}
+#popup-qr{
+  position: fixed;
+  background: linear-gradient(to right, #4db6ac, #64b5f6);
+  padding: 20px;
+  top: 25%;
+  left: 25%;
+}
+
+#payment-popup{
+  position: fixed;
+  background: linear-gradient(to right, #4db6ac, #64b5f6);
+  padding: 20px;
+  top: 25%;
+  left: 25%;
+}
+
+.payment-method{
+  @apply h-20 w-20 border-2 border-yellow-400 rounded-xl p-3 bg-slate-100;
+}
+.payment-method:hover{
+  @apply border border-teal-500  ;
+  
+}
+
+.button-in-login{
+  @apply py-2 px-5 rounded-xl text-white    shadow-xl hover:shadow-2xl;
+  background: linear-gradient(135deg, #004d40, #00796b);
+
+}
+.button-in-login:hover {
+  background: linear-gradient(135deg, #003831, #005d50); /* Darker gradient on hover */
+  transform: scale(1.05); /* Slightly enlarges */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
+
+.button-in-login:active {
+  transform: scale(0.95); /* Shrinks slightly on click */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.3); /* Reduces shadow on click */
+}
+
+
+.add-to-cart-btn{
+  background: linear-gradient(135deg, #1b7979, #77cbcb);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-to-cart-btn:hover{
+  background: linear-gradient(135deg, #00a4a4, #00dcdc);
+}
+
+
+.product-div{
+  box-shadow: 
+  0 4px 6px rgba(0, 0, 0, 0.1),   /* Bottom shadow */
+  0 -4px 6px rgba(0, 0, 0, 0.1),  /* Top shadow */
+  0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.category-product-container{
+  @apply  space-x-6 overflow-x-auto  pt-0 flex m-2 p-2;
+  scrollbar-width: none;
+  /* -ms-overflow-style: none; */
+}
+
+#login-div > form > div > input{
+  @apply border-2 w-[100%] border-slate-300 p-1 outline-none focus:border-teal-500 rounded-md font-semibold;
+}
+
+.form-element-signup > input{
+  @apply  w-[90%] border-2 border-slate-400 p-1 border-opacity-65 rounded-md outline-none focus:border-2 focus:border-teal-300;
+}
+
+.form-element-signup{
+  @apply space-y-1;
+}
+
+.product-options{
+  @apply font-sans text-blue-500 p-1 border-blue-600 h-16 w-auto text-[0.8em] flex flex-col justify-center items-center;
+  
+}
+
+
+
+@tailwind utilities;

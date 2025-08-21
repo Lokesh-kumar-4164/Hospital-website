@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novocare pharmacy</title>
+    <link rel="stylesheet" href="../common.css">
+</head>
+<body class="font-sans">
+    <div id="loading-gif" class="w-[100vw] h-[100vh] flex justify-center items-center ">
+        <img class="h-40 w-40" src="../assets/loadingGif.gif" alt="">
+    </div>
+    <div id="main-container" class="hidden">
+    <div>
+     <div class=" w-[100] h-32 flex justify-center items-center" id="search-bg-img">
+        <div class="search-meds w-[25%] flex relative">
+            <input id ="search-meds-bar" type="search" autocomplete="off" class="rounded-l-2xl w-[90%] h-9 p-2" placeholder="Search for a medicine" >
+            <img src="../assets/search-svg.svg" class="h-9 w-9 bg-teal-400 rounded-xl">
+            <div id = "search-container" class="absolute top-9 left-0 z-20 w-[100%] rounded-xl space-y-2 bg-slate-50 shadow-2xl max-h-80 overflow-hidden">
+                <template template-of-search-meds>
+                        <div class="px-3 h-auto cursor-pointer">
+                            <p medicine-name class="text-[0.9rem] font-semibold mt-2 mb-0">G Lokesh kumar</p>
+                            <p medicine-category class="mt-0 font-semibold opacity-70">Category </p>
+                        </div>
+                    
+            </template>
+            </div>
+        </div>
+     </div>
+    </div>
+
+   
+    <template template-of-products>
+        <div class="product-div  space-y-2 p-4 rounded-xl relative max-w-56 min-h-96 min-w-56">
+            <img product-image src="../assets/ayurvadic-meds-img.webp" class="h-40 w-40 rounded-sm shadow-md">
+            <h2 product-name class=" font-semibold text-[1em]">Ayurveda product</h2>
+            <div class="absolute top-[70%] flex flex-col pl-4  left-1">
+                <div class="flex items-center  h-8">
+                    <img src="../assets/rupee-symbol.svg" class="h-5 w-3 opacity-70">
+                    <p product-price class="pt-3">99.99</p>
+                </div>
+                <button add-to-cart-btn class="add-to-cart-btn font-semibold w-[100%]">ADD TO CART</button>
+            </div>
+        </div>
+    </template>
+      
+    <div id="baby-care-product-container" class="category-product-container h-full w-full">
+        <!-- React component taken -->
+    </div>
+    <hr/>
+    <div id="category-container" class="m-10">
+       
+    </div>
+   
+</div>
+    <script type="module" src="./productViewed.jsx"></script>
+</body>
+</html>

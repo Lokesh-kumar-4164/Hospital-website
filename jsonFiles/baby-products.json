@@ -1,0 +1,174 @@
+{
+    "babyProducts": [
+      {
+
+        "id": 1,
+        "name": "Gentle Baby Soap",
+        "price": 2.5,
+        "category":"baby care",
+        "description": "Mild soap for baby's sensitive skin.",
+        "extra-details": "Hypoallergenic, tear-free, with moisturizing agents."
+      },
+      {
+        "id": 2,
+        "name": "Natural Baby Soap",
+        "price": 3.0,
+        "category":"baby care",
+        "description": "Organic soap with natural ingredients.",
+        "extra-details": "Contains shea butter and aloe vera for hydration."
+      },
+      {
+        "id": 3,
+        "name": "Lavender Baby Soap",
+        "price": 2.8,
+        "category":"baby care",
+        "description": "Calming soap with lavender scent.",
+        "extra-details": "Ideal for bedtime baths; soothes baby skin."
+      },
+      {
+        "id": 4,
+        "name": "Moisturizing Baby Soap",
+        "price": 3.5,
+        "category":"baby care",
+        "description": "Soap with extra moisturizing properties.",
+        "extra-details": "Infused with chamomile and almond oil."
+      },
+      {
+        "id": 5,
+        "name": "Herbal Baby Soap",
+        "price": 3.2,
+        "category":"baby care",
+        "description": "Herbal formula for soft and supple skin.",
+        "extra-details": "Contains extracts of neem and calendula."
+      },
+      {
+        "id": 6,
+        "name": "Premium Baby Diapers (Small)",
+        "price": 12.0,
+        "category":"baby care",
+        "description": "Small-sized premium diapers for newborns.",
+        "extra-details": "Leak-proof and highly absorbent."
+      },
+      {
+        "id": 7,
+        "name": "Comfort Baby Diapers (Medium)",
+        "price": 14.0,
+        "category":"baby care",
+        "description": "Medium-sized diapers for active babies.",
+        "extra-details": "Stretchable waistband with soft texture."
+      },
+      {
+        "id": 8,
+        "name": "Eco-friendly Baby Diapers (Large)",
+        "price": 16.0,
+        "category":"baby care",
+        "description": "Large-sized biodegradable diapers.",
+        "extra-details": "Made with plant-based materials."
+      },
+      {
+        "id": 9,
+        "name": "Gentle Baby Wipes",
+        "price": 3.0,
+        "category":"baby care",
+        "description": "Soft and gentle wipes for cleaning baby.",
+        "extra-details": "Alcohol-free, enriched with aloe vera."
+      },
+      {
+        "id": 10,
+        "name": "Fragrance-Free Baby Wipes",
+        "price": 3.5,
+        "category":"baby care",
+        "description": "Wipes with no added fragrance for sensitive skin.",
+        "extra-details": "Dermatologist-tested and safe for daily use."
+      },
+      {
+        "id": 11,
+        "name": "Organic Baby Wipes",
+        "price": 4.0,
+        "category":"baby care",
+        "description": "Organic cotton wipes for eco-conscious parents.",
+        "extra-details": "Infused with chamomile and cucumber extracts."
+      },
+      {
+        "id": 12,
+        "name": "Rice Baby Cereal",
+        "price": 5.0,
+        "category":"baby care",
+        "description": "Iron-fortified rice cereal for babies.",
+        "extra-details": "Easily digestible and gluten-free."
+      },
+      {
+        "id": 13,
+        "name": "Wheat Baby Cereal",
+        "price": 5.5,
+        "category":"baby care",
+        "description": "Whole wheat cereal for growing babies.",
+        "extra-details": "Rich in vitamins and minerals."
+      },
+      {
+        "id": 14,
+        "name": "Multigrain Baby Cereal",
+        "price": 6.0,
+        "category":"baby care",
+        "description": "Cereal with a blend of multiple grains.",
+        "extra-details": "Contains rice, oats, and millet for balanced nutrition."
+      },
+      {
+        "id": 15,
+        "name": "Oats Baby Cereal",
+        "price": 6.5,
+        "category":"baby care",
+        "description": "Organic oatmeal cereal for babies.",
+        "extra-details": "Rich in fiber and gentle on the tummy."
+      },
+      {
+        "id": 16,
+        "name": "Soothing Baby Lotion",
+        "price": 7.0,
+        "category":"baby care",
+        "description": "Gentle lotion for soft and smooth skin.",
+        "extra-details": "Contains aloe vera and vitamin E."
+      },
+      {
+        "id": 17,
+        "name": "Nourishing Baby Cream",
+        "price": 8.0,
+        "category":"baby care",
+        "description": "Cream for deep nourishment of baby skin.",
+        "extra-details": "Enriched with shea butter and almond oil."
+      },
+      {
+        "id": 18,
+        "name": "Sensitive Skin Baby Lotion",
+        "price": 7.5,
+        "category":"baby care",
+        "description": "Lotion formulated for sensitive baby skin.",
+        "extra-details": "Hypoallergenic and dermatologist-tested."
+      },
+      {
+        "id": 19,
+        "name": "Lavender Baby Lotion",
+        "price": 8.5,
+        "category":"baby care",
+        "description": "Relaxing lotion with a lavender scent.",
+        "extra-details": "Ideal for bedtime massages."
+      },
+      {
+        "id": 20,
+        "name": "Herbal Baby Lotion",
+        "price": 9.0,
+        "category":"baby care",
+        "description": "Lotion with herbal extracts for baby skin.",
+        "extra-details": "Contains neem and chamomile extracts."
+      },
+      {
+        "id": 21,
+        "name": "Moisturizing Baby Cream",
+        "price": 8.5,
+        "category":"baby care",
+        "description": "Cream with extra moisturizing properties.",
+        "extra-details": "Rich in cocoa butter and glycerin."
+      }
+    ]
+  }
+  

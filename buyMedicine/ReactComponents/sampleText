@@ -1,0 +1,43 @@
+ <div class="flex p-4 space-x-16">
+
+        <div image-carrier-div class="w-[40%]">
+            <img src="../../assets/personal-care-meds-img.jpg" class="rounded-xl h-96" alt=""/>
+        </div>
+        <div class="w-[80%] space-y-3">
+            <h2 product-name class="text-3xl">Product name</h2>
+            <span>Category:</span>
+            <span category-name>Baby care</span><hr class="border-2 w-[100%]"/>
+            <div price class="flex" ><img src="../../assets/rupee-symbol.svg" class="w-4 opacity-70 block"/><p>999</p></div>
+            <p>Inclusive of all taxes</p>
+            <div id="description" >
+                <h2 class="text-2em pb-2">About product</h2><hr/>
+                <p class="text-[0.8rem]">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Et quo consequatur pariatur voluptates non fugiat blanditiis nemo reprehenderit ipsam, modi a praesentium asperiores voluptatum illum. Nobis eum minus possimus maiores?</p>
+            </div>
+            <div class="h-8"></div>
+            
+            <div class="flex">
+                <div class="product-options">
+                    <img src="../assets/free-delivery.svg"  class="h-10"/>
+                    <P class="text-[0.8em]">Free Delivery</P>
+                </div>
+                
+                <div class="product-options">
+                    <img src="../assets/returnable.svg" class="h-10" alt=""/>
+                    <p class="text-[0.8em]">returnable</p>
+                </div>
+                <div class="product-options">
+                    <img src="../assets/secured-transaction.svg" class="h-10" alt=""/>
+                    <p class="text-[0.8em]">Secured Transaction</p>
+                </div>
+                
+                
+            </div>
+            <hr/>
+            
+            <div class="text-blue-500">
+                <span>Free Delivery on </span><span id="delivery-date">lakvbdklih</span>
+            </div>
+            <button class="add-to-cart-btn">ADD TO CART</button>
+        </div>
+        
+    </div>

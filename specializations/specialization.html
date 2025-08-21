@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>specialists</title>
+    <link rel="stylesheet" href="../common.css">
+</head>
+<body>
+    <template id="doctor-card-template">
+        <div class="doctor-card " id="dermatologist">
+            <div class="image-in-card">
+                <img src=""  class="img-in-img-div">
+            </div>
+            <div class="details  ">
+                <p class="p-name"></p>
+                <p class="p-in-details pEdu"> </p>
+                <p class="p-in-details pReg"></p>
+                <div class="experience flex space-x-3">
+                    <img src="../assets/experience.svg" class="h-6 w-6">
+                    <p class="p-in-details pExp"></p>
+                </div>
+                <div class="experience flex space-x-3">
+                    <img src="../assets/location.svg" class="h-6 w-6">
+                    <p class="p-in-details pLoc"></p>
+                </div>
+                <p class="pSpe"></p>
+            </div>
+            <hr>
+            <div class="available flex  justify-between items-center">
+               <div class="text-sm">
+                <p>Days: Mon-sat</p>
+                <p>Timings: 10:00am - 6:00pm</p>
+               </div>
+               <button class="book-appointment-btn">Book Appointment</button>
+            </div>
+           
+        </div>
+    </template>
+    <!-- template ended here  -->
+    <div class="h-auto flex space-x-5 m-12  items-center ">
+        <img src="../assets/logo2.jpg" class="h-24 w-24 rounded-xl ">
+        <h1 class="text-[1.7rem]">NovaCare Hospitals</h1>
+    </div>
+
+    <div class="about m-12">
+        <h1 class="text-[1.5rem] mb-3">About Dermatology at NovaCare</h1>
+        <p class="font-sans">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui ut voluptatum beatae repudiandae maiores minima ratione deserunt vero itaque! Reiciendis maxime animi enim nisi sit necessitatibus nostrum iusto sint eius.</p>
+    </div> 
+    <div class="doctor-cards m-3 font-sans p-5 "></div>
+    <div class="h-16"></div>
+    <script src="./specialization.js"></script>
+</body>
+</html>

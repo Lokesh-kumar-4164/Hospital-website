@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Chosen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../common.css">
+
+</head>
+<body class="">
+
+    <div loading-gif-container class="flex justify-center items-center h-[100vh] w-[100wh] z-20 bg-white">
+        <img src="../assets/loadingGif.gif" alt="">
+    </div>
+    
+    <!-- popup qr  -->
+    <div id="popup-qr" class="hidden z-10 space-y-4 shadow-2xl rounded-xl w-[50%]  flex-col justify-center items-center">
+        <p class="font-serif text-[1.3rem]">Take a picture of this QR Code and show it in the Hospital.</p>
+        <p class="font-light">If possible scan it check it once to verfiy</p>
+        <div id="qr-div" class="p-1 bg-white">
+
+        </div>
+        <button id="done-btn" type="button" class="shadow-xl mx-[25%] rounded-lg  bg-teal-800 px-4 py-2 text-white hover:bg-teal-400 hover:text-black ">
+            Done
+        </button>
+
+    </div>
+
+    <!-- payment popup  -->
+    <div id="payment-popup" class="hidden z-10 space-y-4 shadow-2xl rounded-xl w-[50%]  flex-col justify-center items-center">
+        <p class="font-serif text-[1.3rem]">Choose a payment method</p>
+        
+        <div id="payment-options" class="flex p-3 bg-slate-100 rounded-xl space-x-5">
+            <img src="../assets/upi-icon.webp" class="payment-method">
+            <img src="../assets/netbanking.webp" class="payment-method opacity-55">
+        </div>
+        <button id="payment-done-btn" type="button" class="shadow-xl mx-[25%] rounded-lg  bg-teal-800 px-4 py-2 text-white hover:bg-teal-400 hover:text-black ">
+           Payment Done
+        </button>
+
+    </div>
+
+
+    <div id="main-container" class="hidden">
+
+    
+    <div class=" h-auto flex space-x-5 mt-12 mx-12  items-center ">
+        <img src="../assets/logo2.jpg" class="h-24 w-24 rounded-xl ">
+        <h1 class="text-[1.7rem]">NovaCare Hospitals</h1>
+    </div>
+    <div class="container flex w-[100%] justify-between mt-5">
+        <div class="form-container  space-y-10 flex flex-col items-center justify-center w-4/6 pt-16">
+            <form action="get">
+                <div class="form-element ">
+                    <label for="user-name" class="">Name</label><br>
+                    <input class="" type="text" autocomplete="off"  name="user-name" id="user-name" required>
+                </div>
+                <div class="form-element">
+                    <label for="user-phno">Phone</label><br>
+                    <input type="number" name="user-phno" minlength="10" maxlength="10" autocomplete="off" id="user-phno" required>
+                </div>
+                <div class="form-element">
+                    <label for="user-age">Age</label><br>
+                    <input type="number" id="user-age" name="user-age" required>
+                </div>
+                <div class="form-element">
+                    <label for="user-email">Email</label><br>
+                    <input type="email" id="user-email" autocomplete="off"  name="user-email" required>
+                </div>
+                <div class="form-element rounded-xl">
+                    <label for="select-in-doctor-page"> Select time</label><br>
+                    <select name=" rounded-xl" id="select-in-doctor-page" class="rounded-xl text-white bg-teal-800 p-2 outline-none" id="" >
+                        <option value="" selected disabled hidden>Select time</option>
+                        <option value="9-10" >9am - 10am</option>
+                        <option value="10-11">10am - 11am</option>
+                        <option value="11-12">11am - 12pm</option>
+                        <option value="2-3">2pm - 3pm</option>
+                        <option value="3-4">3pm - 4pm</option>
+                        <option value="4-5">4pm - 5pm</option>
+                        <option value="5-6">5pm - 6pm</option>
+                    </select>
+        
+                </div>
+                
+                <div class="form-element ">
+                    <button id="btn" class=" book-appointment-btn bg-teal-600">Book appointment</button>
+                </div>
+            </form>
+        </div>
+        <div class="details-carrier h-2/6 w-2/6  pb-5">
+            <div class=" flex flex-col justify-center items-center p-10"> 
+                <img src="" class="doc-img h-40 w-40 rounded-xl border-2 border-teal-400">   
+            </div>
+            <div class="h-8"></div>
+            <div class="flex flex-col justify-start items-start px-7">
+                <p class="doc-description font-light">Hi i am lokesh specialist in dermstology</p>
+                <h2 class=" text-[1.5em] mt-3 mb-1 font-serif text-teal-800">Choosen doctor</h2>
+                <p class="doctor-name text-[1.2em] ">Doctor name : G Lokesh kumar</p>
+                <p class="doctor-specialization text-[1.2em] " >Specialization : Dermatology</p>
+            </div>
+        </div>
+    </div>
+    
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+
+    <script type="module" src="./doctorPage.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+ {
+   "products" : [
+  {
+    "id": 1,
+    "name": "Pampers Premium Care Diapers",
+    "price": 699.50,
+    "category": "Baby Care",
+    "sub-category": "Diapers",
+    "description": "Premium quality diapers for ultimate baby comfort, made with soft and breathable materials.",
+    "extra-details": "Includes wetness indicator and extra absorb channels for dryness.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/llpb62t784v0fu22ksvpl/pampers-premium-care-diapers.webp?rlkey=wq23gwchdw703r0dvoh4e396u&st=3vrplaw3&raw=1"
+  },
+  
+  {
+    "id": 2,
+    "name": "Huggies Wonder Pants",
+    "price": 449.99,
+    "category": "Baby Care",
+    "sub-category": "Diapers",
+    "description": "Soft and stretchable diaper pants for active babies.",
+    "extra-details": "Features an absorb-lock layer and cottony softness.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/ukzzwhocsf1rpiidjry77/huggies-wonder-pants.jpg?rlkey=rhqkdv2seuz17mp1b8jgff7ep&st=vt6lvavd&raw=1"
+  },
+  {
+    "id": 3,
+    "name": "MamyPoko Pants Extra Absorb",
+    "price": 499.00,
+    "category": "Baby Care",
+    "sub-category": "Diapers",
+    "description": "Diaper pants with crisscross absorbent sheet for up to 12 hours of absorption.",
+    "extra-details": "Provides a snug fit and gentle care.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/6freyyd9rj0og40u8y4fu/mamy-poco-pants-extra-absorb.jpg?rlkey=xgt5aadm8kgdeav7eyihfyl8k&st=9cah5ls7&raw=1"
+  },
+  {
+    "id": 4,
+    "name": "Supples Baby Pants Diapers",
+    "price": 375.75,
+    "category": "Baby Care",
+    "sub-category": "Diapers",
+    "description": "Budget-friendly diapers with soft elastic and zig-zag top layer.",
+    "extra-details": "Keeps baby dry and comfortable for hours.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/cspor8jyoxnrk0ebi0jsn/supples-baby-pants.jpg?rlkey=ixglwk49j5z43395i6pdkpkgw&st=co257xop&raw=1"
+  },
+  {
+    "id": 5,
+    "name": "Johnson's Baby Wipes",
+    "price": 225.50,
+    "category": "Baby Care",
+    "sub-category": "Wipes",
+    "description": "Mild and gentle wipes for baby's delicate skin.",
+    "extra-details": "Infused with moisturizing lotion to prevent dryness.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/859yx4jpqnsmcdrrpgyjp/johnsons-baby-wipes.jpg?rlkey=w936uktudwg5t9x70yvbyn8k6&st=mifcxu00&raw=1"
+  },
+  {
+    "id": 6,
+    "name": "Himalaya Gentle Baby Wipes",
+    "price": 199.99,
+    "category": "Baby Care",
+    "sub-category": "Wipes",
+    "description": "Herbal wipes enriched with aloe vera and Indian lotus extracts.",
+    "extra-details": "Free from parabens and alcohol.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/5ikm3ktcpgbpfklur95jw/himalaya-gentle-wipes.jpg?rlkey=pao6aqxnvwiavd8c6z3pgw4c3&st=6nruubgp&raw=1"
+  },
+  {
+    "id": 7,
+    "name": "Johnson's Baby Soap",
+    "price": 110.25,
+    "category": "Baby Care",
+    "sub-category": "Baby Soaps",
+    "description": "Mild baby soap with a rich creamy lather for gentle cleaning.",
+    "extra-details": "Dermatologically tested and hypoallergenic.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/kzxdp4rcfo82rh9f5dvmg/johnsons-baby-soap.jpg?rlkey=jumj4yocg5jxlv5v7uql3dyj5&st=t36mpj1p&raw=1"
+  },
+  {
+    "id": 8,
+    "name": "Himalaya Extra Moisturizing Baby Soap",
+    "price": 85.75,
+    "category": "Baby Care",
+    "sub-category": "Baby Soaps",
+    "description": "Herbal baby soap enriched with almond oil and olive oil.",
+    "extra-details": "Nourishes and hydrates baby's skin.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/565b9kr1h8nyl8wb86ge8/himalaya-extra-misturizing-soap.jpg?rlkey=y9d212uux15tii1j38qob04gg&st=frbahd7k&raw=1"
+  },
+  {
+    "id": 9,
+    "name": "Johnson's Baby Lotion",
+    "price": 220.00,
+    "category": "Baby Care",
+    "sub-category": "Baby Lotions",
+    "description": "Gentle baby lotion to keep skin soft and smooth.",
+    "extra-details": "Clinically proven mildness formula.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/p6en17c27vlokow6ztdc4/johnsons-baby-lotion.jpg?rlkey=ty0vl3v0frg4bixa37f9lc8lt&st=zvhfd8ql&raw=1"
+  },
+  {
+    "id": 10,
+    "name": "Mamaearth Moisturizing Daily Lotion for Babies",
+    "price": 299.99,
+    "category": "Baby Care",
+    "sub-category": "Baby Lotions",
+    "description": "Natural lotion with cocoa and shea butter for baby's delicate skin.",
+    "extra-details": "Hypoallergenic and free from harmful chemicals.",
+    "imgSrc": "https://www.dropbox.com/scl/fi/ihundyykgwj86vkfcv79l/mamearth-baby-lotion.jpg?rlkey=0namdeyofnk8m8kgknw4u8dch&st=xe5ypkjm&raw=1"
+  },
+  
+    {
+      "id": 11,
+      "name": "Dabur Ashwagandha Capsules",
+      "price": 349.99,
+      "category": "Ayurveda",
+      "sub-category": "Herbs",
+      "description": "Ashwagandha capsules for stress relief and immunity enhancement.",
+      "extra-details": "Contains pure ashwagandha extract, known for its adaptogenic properties.",
+      "imgSrc": "https://www.dropbox.com/scl/fi/ictnj4rocrzyzqdgg5bu9/dabur-aswagandha-capsules.jpg?rlkey=om9fe9r01b7gc6xg8rxb46i9k&st=nb3dtjaa&raw=1"
+    },
+    {
+      "id": 12,
+      "name": "Patanjali Giloy Tablets",
+      "price": 120.50,
+      "category": "Ayurveda",
+      "sub-category": "Herbs",
+      "description": "Giloy tablets to boost immunity and maintain overall health.",
+      "extra-details": "Enriched with the goodness of pure giloy stem extract.",
+      "imgSrc": "https://www.dropbox.com/scl/fi/0t0qcwzghxoxxuvsnjfks/patanjali-giloy-tablets.jpg?rlkey=5llrp5zwast4yhgwbz7wbgvwu&st=k3dv6jkz&raw=1"
+    },
+    {
+      "id": 13,
+      "name": "Himalaya Brahmi Tablets",
+      "price": 185.00,
+      "category": "Ayurveda",
+      "sub-category": "Herbs",
+      "description": "Brahmi tablets for enhancing cognitive functions and memory.",
+      "extra-details": "Contains standardized extract of Brahmi leaves.",
+      "imgSrc": "https://www.dropbox.com/scl/fi/d9bpul33dhbv20o6cfosp/himalaya-brahmi-tablets.jpg?rlkey=v9lb8mvdguq4cvy87hor0acqw&st=cyvgi8ke&raw=1"
+    },
+    {
+      "id": 14,
+      "name": "Baidhyanath Aloe Vera Juice",
+      "price": 249.99,
+      "category": "Ayurveda",
+      "sub-category": "Herbal Juices",
+      "description": "Aloe vera juice for digestion, skin health, and hydration.",
+      "extra-details": "Made with fresh aloe vera gel and free from added sugar.",
+      "imgSrc": "https://www.dropbox.com/scl/fi/0a28wyqizb9hpp87fz8xd/baidhyanath-aloe-vera-juice.jpg?rlkey=qr0dsh8oacfrah6ej3ft05j70&st=l8xxc1iq&raw=1"
+    },
+    {
+      "id": 15,
+      "name": "Zandu Amla + Tulsi Herbal Juice",
+      "price": 299.75,
+      "category": "Ayurveda",
+      "sub-category": "Herbal Juices",
+      "description": "Amla and Tulsi herbal juice for immunity and detoxification.",
+      "extra-details": "Blended with natural herbs and free from preservatives.",
+      "imgSrc": "https://www.dropbox.com/scl/fi/cyjtbppfsbhaurrm4yd40/zandu-amla-juice.jpg?rlkey=8fklbh85fv7coqklfzi5tjn5h&st=lng2ue6o&raw=1"
+    },
+      {
+        "id": 16,
+        "name": "Nivea Soft Moisturizing Cream",
+        "price": 165.99,
+        "category": "Personal Care",
+        "sub-category": "Skin Care",
+        "description": "Light moisturizing cream for soft and supple skin.",
+        "extra-details": "Enriched with jojoba oil and vitamin E for long-lasting hydration.",
+        "imgSrc": "https://www.dropbox.com/scl/fi/9doa44gdaz0ui85y8fbrh/nivea-soft-misturizer.jpg?rlkey=pd1m744r8lucbf1fgru2b40fc&st=02e4nroc&raw=1"
+      },
+      {
+        "id": 17,
+        "name": "Himalaya Herbal Neem Face Wash",
+        "price": 130.50,
+        "category": "Personal Care",
+        "sub-category": "Skin Care",
+        "description": "Face wash for clear and glowing skin, removes impurities and prevents pimples.",
+        "extra-details": "Infused with neem and turmeric for antibacterial protection.",
+        "imgSrc": "https://www.dropbox.com/scl/fi/5zmqbaupc0i3v7al14ltq/himalaya-herbal-neem.jpg?rlkey=hxqdcx1wmkcafcmpq17ggis6k&st=1mzvbket&raw=1"
+      },
+      {
+        "id": 18,
+        "name": "Colgate Total Advanced Health Toothpaste",
+        "price": 98.00,
+        "category": "Personal Care",
+        "sub-category": "Oral Care",
+        "description": "Toothpaste for 12-hour protection against germs and cavities.",
+        "extra-details": "Includes fluoride for strengthening enamel.",
+        "imgSrc": "https://www.dropbox.com/scl/fi/t15o20kk7ea8lab1n6w14/colgate-total-advanced.jpg?rlkey=sti3vltudn1gm1p1a2spt2duh&st=86v3qyuc&raw=1"
+      },
+      {
+        "id": 19,
+        "name": "Patanjali Dant Kanti Toothpaste",
+        "price": 85.25,
+        "category": "Personal Care",
+        "sub-category": "Oral Care",
+        "description": "Herbal toothpaste for healthy gums and strong teeth.",
+        "extra-details": "Made with natural ingredients like neem and clove.",
+        "imgSrc": "https://www.dropbox.com/scl/fi/plb4odv193bp5a2bb0gt4/patanjali-dant-kanti-toothpaste.jpg?rlkey=u8ujh2p8s0hxmf4kreisqhs8q&st=jv2dk2w6&raw=1"
+      },
+      {
+        "id": 20,
+        "name": "Gillette Mach3 Razor",
+        "price": 315.99,
+        "category": "Personal Care",
+        "sub-category": "Men's Grooming",
+        "description": "Precision razor for a close and smooth shave.",
+        "extra-details": "Features 3 blades and lubrication strip for ease of use.",
+        "imgSrc": "https://www.dropbox.com/scl/fi/2exnuo7ni8bv6vw3b0htg/gillete-mech3-razor.jpg?rlkey=6pxtbc4stfo2jr4a1zepc0lxd&st=vmineusp&raw=1"
+      },
+      {
+        "id": 21,
+        "name": "Beardo Hair Wax - Strong Hold",
+        "price": 249.50,
+        "category": "Personal Care",
+        "sub-category": "Men's Grooming",
+        "description": "Hair wax for styling and long-lasting hold.",
+        "extra-details": "Non-sticky formula with a matte finish.",
+        "imgSrc": "https://www.dropbox.com/scl/fi/5uno6hvps4nererdp4zfv/beardo-hair-wax.jpg?rlkey=nenxk5g00vlkrhfr22i01k7lz&st=2taw1foc&raw=1"
+      },
+
+      
+        {
+          "id": 22,
+          "name": "Paracetamol 500mg",
+          "price": 25.00,
+          "category": "Tablets",
+          "sub-category": "Fever",
+          "description": "Effective in reducing fever and mild pain.",
+          "extra-details": "Contains 500mg of paracetamol. Suitable for adults and children over 12 years.",
+          "imgSrc": "https://www.dropbox.com/scl/fi/skwwo5e5fo1ild72mhqfv/paracetamol.jpg?rlkey=gwo3klfkeojneezthocn7sl81&st=7gqdahun&raw=1"
+        },
+        {
+          "id": 23,
+          "name": "Dolo 650",
+          "price": 30.00,
+          "category": "Tablets",
+          "sub-category": "Fever",
+          "description": "Widely used for fever and moderate pain relief.",
+          "extra-details": "Fast-acting formulation with 650mg of paracetamol.",
+          "imgSrc": "https://www.dropbox.com/scl/fi/aktly3y1xql3jlscrreej/dolo650.jpg?rlkey=bcinupb5djcocivzynzrgohto&st=syal2o4k&raw=1"
+        },
+        
+        {
+          "id": 24,
+          "name": "Crocin Advance",
+          "price": 28.00,
+          "category": "Tablets",
+          "sub-category": "Fever",
+          "description": "Fast and effective relief from fever and pain.",
+          "extra-details": "Paracetamol-based tablet with quick absorption technology.",
+          "imgSrc": "https://www.dropbox.com/scl/fi/7w5ijorbr0xnm5avpb3si/crocin-advance.jpg?rlkey=57n1dk5qt5g4szu3tsbtl3mj6&st=87tc8836&raw=1"
+        },
+        {
+          "id": 25,
+          "name": "Saridon",
+          "price": 35.00,
+          "category": "Tablets",
+          "sub-category": "Headache",
+          "description": "Triple-action relief for headaches and migraines.",
+          "extra-details": "Contains paracetamol, propyphenazone, and caffeine.",
+          "imgSrc": "https://www.dropbox.com/scl/fi/21lua8k7hxj7h6good4of/saridon.jpg?rlkey=jfol8h2agbssfc9k80fki9aq7&st=kjmzdktg&raw=1"
+        },
+        {
+          "id": 26,
+          "name": "Disprin",
+          "price": 15.00,
+          "category": "Tablets",
+          "sub-category": "Headache",
+          "description": "Fast-dissolving tablet for headache relief.",
+          "extra-details": "Aspirin-based tablet. Can also be used for mild pain.",
+          "imgSrc": "https://www.dropbox.com/scl/fi/in7tteunpxhfxdqddj1br/dispirin.jpg?rlkey=u5qdacsb897th54zuex91czqg&st=21295t7u&raw=1"
+        },
+        
+        {
+          "id": 27,
+          "name": "Sinarest",
+          "price": 45.00,
+          "category": "Tablets",
+          "sub-category": "Cold",
+          "description": "Relieves symptoms of cold, including nasal congestion and headache.",
+          "extra-details": "Combination of paracetamol, phenylephrine, and chlorpheniramine.",
+          "imgSrc": "https://www.dropbox.com/scl/fi/co0t9ltxvvaglbil19447/sinarest.jpg?rlkey=uvjdn7af9ka45ib9359vbe43j&st=awg10v18&raw=1"
+        },
+        
+        {
+          "id": 28,
+          "name": "Alerid",
+          "price": 30.00,
+          "category": "Tablets",
+          "sub-category": "Cold",
+          "description": "Treats cold and allergy-related symptoms effectively.",
+          "extra-details": "Contains cetirizine for long-lasting relief.",
+          "imgSrc": "https://www.dropbox.com/scl/fi/5oqyi2aub2sa71u3ixy10/alerid-syrup.jpg?rlkey=nqp8j9ptsgy4255mx06euq7u3&st=ke7w63zv&raw=1"
+        }
+      
+]
+ }
